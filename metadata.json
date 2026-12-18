@@ -1,0 +1,6 @@
+{
+  "name": "LexiCheck NLP — Grammar and Spell Checker",
+  "description": "An interactive BS Artificial Intelligence NLP Grammar and Spell Checker workbench with real tokenization, POS tagging, edit-distance spell checking, LanguageTool API + offline grammar fallback, and a trainable ML evaluation lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
